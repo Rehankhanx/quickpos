@@ -1,0 +1,195 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    QUICKPOS - QUICK START GUIDE                               ║
+║                    ════════════════════════════════                           ║
+║                    Complete Setup in 5 Minutes!                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  STEP 1: INSTALL XAMPP                                                        │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   1. Download XAMPP from: https://www.apachefriends.org/download.html
+   2. Run the installer
+   3. Install to: C:\xampp
+   4. Click Next → Next → Finish
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  STEP 2: START XAMPP                                                          │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   1. Open: C:\xampp\xampp-control.exe
+   2. Click "Start" next to Apache  → Wait for GREEN
+   3. Click "Start" next to MySQL   → Wait for GREEN
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  STEP 3: CREATE PROJECT FOLDER                                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   Create this folder:
+   
+   C:\xampp\htdocs\quickpos\
+   
+   Then create these subfolders inside:
+   ├── config\
+   ├── sql\
+   ├── includes\
+   ├── assets\
+   │   └── css\
+   ├── pages\
+   └── ajax\
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  STEP 4: COPY FILES                                                           │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   Copy each PHP file to its correct folder:
+
+   ┌─────────────────────────────┬────────────────────────────────┐
+   │ FILE                        │ COPY TO FOLDER                 │
+   ├─────────────────────────────┼────────────────────────────────┤
+   │ database.php                │ config\                        │
+   │ database.sql                │ sql\                           │
+   │ auth.php                    │ includes\                      │
+   │ functions.php               │ includes\                      │
+   │ header.php                  │ includes\                      │
+   │ footer.php                  │ includes\                      │
+   │ style.css                   │ assets\css\                    │
+   │ dashboard.php               │ pages\                         │
+   │ pos.php                     │ pages\                         │
+   │ products.php                │ pages\                         │
+   │ categories.php              │ pages\                         │
+   │ inventory.php               │ pages\                         │
+   │ suppliers.php               │ pages\                         │
+   │ sales.php                   │ pages\                         │
+   │ reports.php                 │ pages\                         │
+   │ users.php                   │ pages\                         │
+   │ settings.php                │ pages\                         │
+   │ login.php (ajax)            │ ajax\                          │
+   │ logout.php                  │ ajax\                          │
+   │ get_products.php            │ ajax\                          │
+   │ get_product.php             │ ajax\                          │
+   │ get_product_by_barcode.php  │ ajax\                          │
+   │ get_pos_products.php        │ ajax\                          │
+   │ save_product.php            │ ajax\                          │
+   │ delete_product.php          │ ajax\                          │
+   │ save_sale.php               │ ajax\                          │
+   │ get_sales.php               │ ajax\                          │
+   │ get_sale_details.php        │ ajax\                          │
+   │ save_category.php           │ ajax\                          │
+   │ delete_category.php         │ ajax\                          │
+   │ save_supplier.php           │ ajax\                          │
+   │ delete_supplier.php         │ ajax\                          │
+   │ adjust_stock.php            │ ajax\                          │
+   │ save_user.php               │ ajax\                          │
+   │ toggle_user.php             │ ajax\                          │
+   │ save_settings.php           │ ajax\                          │
+   │ index.php                   │ quickpos\ (root)               │
+   └─────────────────────────────┴────────────────────────────────┘
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  STEP 5: OPEN THE APPLICATION                                                 │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   Open your browser and go to:
+   
+   ╔══════════════════════════════════════════╗
+   ║  http://localhost/quickpos/              ║
+   ╚══════════════════════════════════════════╝
+
+   The database will be created automatically!
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│  STEP 6: LOGIN                                                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   ┌────────────┬────────────┬─────────────────────────────┐
+   │ ROLE       │ USERNAME   │ PASSWORD                    │
+   ├────────────┼────────────┼─────────────────────────────┤
+   │ Admin      │ admin      │ admin123                    │
+   │ Cashier    │ cashier    │ cashier123                  │
+   └────────────┴────────────┴─────────────────────────────┘
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  ✓ DONE! YOU CAN NOW USE QUICKPOS!                                           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+════════════════════════════════════════════════════════════════════════════════
+                              IMPORTANT URLs
+════════════════════════════════════════════════════════════════════════════════
+
+   QuickPOS Application:    http://localhost/quickpos/
+   phpMyAdmin (Database):   http://localhost/phpmyadmin/
+   XAMPP Dashboard:         http://localhost/
+
+
+════════════════════════════════════════════════════════════════════════════════
+                           DAILY USAGE CHECKLIST
+════════════════════════════════════════════════════════════════════════════════
+
+   □ Open XAMPP Control Panel
+   □ Start Apache (click Start → wait for green)
+   □ Start MySQL (click Start → wait for green)  
+   □ Open browser → http://localhost/quickpos/
+   □ Login and start selling!
+
+
+════════════════════════════════════════════════════════════════════════════════
+                            KEYBOARD SHORTCUTS
+════════════════════════════════════════════════════════════════════════════════
+
+   F12         →  Complete Sale (in POS screen)
+   Enter       →  Add scanned product to cart
+   Ctrl + P    →  Print invoice
+
+
+════════════════════════════════════════════════════════════════════════════════
+                              TROUBLESHOOTING
+════════════════════════════════════════════════════════════════════════════════
+
+   PROBLEM: Blank page or error
+   SOLUTION: Make sure Apache and MySQL are running (both green)
+
+   PROBLEM: "Table doesn't exist" error  
+   SOLUTION: Go to http://localhost/phpmyadmin/
+             → Click quickpos_db → Import → Select sql/database.sql
+
+   PROBLEM: Login not working
+   SOLUTION: Username/password are case-sensitive
+             Use exactly: admin / admin123
+
+   PROBLEM: Page shows PHP code
+   SOLUTION: Access via http://localhost/quickpos/ NOT by opening file directly
+
+   PROBLEM: Port 80 in use
+   SOLUTION: Close Skype/IIS, or change Apache port to 8080
+
+
+════════════════════════════════════════════════════════════════════════════════
+                              SYSTEM FEATURES
+════════════════════════════════════════════════════════════════════════════════
+
+   ✓ POS Terminal with barcode scanning
+   ✓ Product management with categories
+   ✓ Inventory tracking & stock alerts
+   ✓ Sales processing with discounts
+   ✓ Invoice printing
+   ✓ Daily/Monthly reports
+   ✓ Profit/Loss analysis
+   ✓ User management (Admin/Cashier roles)
+   ✓ Supplier management
+   ✓ Stock adjustments with history
+   ✓ Configurable tax rates
+   ✓ Responsive design
+
+
+════════════════════════════════════════════════════════════════════════════════
+                         CREATED WITH ❤️ FOR XAMPP
+════════════════════════════════════════════════════════════════════════════════
